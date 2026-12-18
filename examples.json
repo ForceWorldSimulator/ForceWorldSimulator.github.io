@@ -4,7 +4,7 @@
       "id": "blackboard",
       "label": "Blackboard wiping",
       "force": {
-        "video": "https://forceworldsimulator.github.io/forceworld/assets/force/blackboard-urdf-final-clean.mp4",
+        "video": "assets/force/blackboard-urdf-final-clean.mp4",
         "poster": "assets/force/blackboard-poster-final-clean.jpg",
         "caption": "Full sequence · 31.7 s"
       }
@@ -13,7 +13,7 @@
       "id": "unlock",
       "label": "Unlocking",
       "force": {
-        "video": "https://forceworldsimulator.github.io/forceworld/assets/force/unlock-urdf-final-clean.mp4",
+        "video": "assets/force/unlock-urdf-final-clean.mp4",
         "poster": "assets/force/unlock-poster-final-clean.jpg",
         "caption": "Full sequence · 42.8 s"
       }
@@ -22,7 +22,7 @@
       "id": "cucumber",
       "label": "Cucumber peeling",
       "force": {
-        "video": "https://forceworldsimulator.github.io/forceworld/assets/force/cucumber-urdf-final-clean.mp4",
+        "video": "assets/force/cucumber-urdf-final-clean.mp4",
         "poster": "assets/force/cucumber-poster-final-clean.jpg",
         "caption": "Full sequence · 146.6 s"
       }
@@ -31,7 +31,7 @@
       "id": "bulb",
       "label": "Bulb screwing",
       "force": {
-        "video": "https://forceworldsimulator.github.io/forceworld/assets/force/bulb-urdf-1783574121-clean.mp4",
+        "video": "assets/force/bulb-urdf-1783574121-clean.mp4",
         "poster": "assets/force/bulb-poster-1783574121-clean.jpg",
         "caption": "Full sequence · 56.0 s"
       }
@@ -42,11 +42,11 @@
     "videos": [
       {
         "label": "Vision only",
-        "src": "https://forceworldsimulator.github.io/forceworld/assets/pusht/ep03-real-first20.mp4"
+        "src": "assets/pusht/ep03-real-first20.mp4"
       },
       {
         "label": "ForceWorld",
-        "src": "https://forceworldsimulator.github.io/forceworld/assets/pusht/ep03-target-first20.mp4"
+        "src": "assets/pusht/ep03-target-first20.mp4"
       }
     ]
   }
